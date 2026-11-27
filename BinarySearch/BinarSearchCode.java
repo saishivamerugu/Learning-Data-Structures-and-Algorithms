@@ -11,13 +11,10 @@ public class BinarSearchCode {
         if (index != -1) {
             System.out.println("Element found at index: " + index);
             System.out.println("Element: " + arr[index]);
-        } else {
-            System.out.println("Element not found");
-        }
+        } else System.out.println("Element not found");
     }
 
     public static int findBinarySearch(int[] arr, int target) {
-
         int low = 0;
         int high = arr.length - 1;
         while (low <= high) {
